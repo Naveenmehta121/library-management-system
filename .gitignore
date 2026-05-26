@@ -1,0 +1,9 @@
+bin/
+*.class
+.project
+.classpath
+.settings/
+.idea/
+.vscode/
+*.tmp
+*.bak
